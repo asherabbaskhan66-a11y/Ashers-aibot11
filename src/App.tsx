@@ -53,6 +53,7 @@ import { Composer } from './components/Composer';
 import { ModelSheet } from './components/ModelSheet';
 import { WebGPUNotice } from './components/WebGPUNotice';
 import { PWAInstallButton } from './components/PWAInstallButton';
+import { SplashScreen } from './components/SplashScreen';
 
 export default function App() {
   const [settings, setSettings] = useState<AppSettings>(() => loadSettings());
@@ -419,6 +420,7 @@ export default function App() {
 
   return (
     <div className="flex h-dvh w-full overflow-hidden bg-[#0B0D10] text-[#F3F4F6]">
+      <SplashScreen />
       <Sidebar
         open={sidebarOpen}
         onClose={() => setSidebarOpen(false)}
@@ -469,7 +471,7 @@ export default function App() {
 
           <div className="flex items-center gap-1 shrink-0">
             <div className="hidden sm:block">
-              <PWAInstallButton compact />
+              <PWAInstallButton compact showFallback={false} />
             </div>
             <button
               type="button"
@@ -677,6 +679,13 @@ export default function App() {
                         </span>
                       </button>
                     ))}
+                  </div>
+
+                  {/* Mobile / Android home screen install action */}
+                  <div className="flex justify-center pt-1 sm:hidden">
+                    <div className="w-full max-w-xs">
+                      <PWAInstallButton />
+                    </div>
                   </div>
                 </div>
               )}

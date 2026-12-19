@@ -91,7 +91,7 @@ All model IDs are verified against the installed `@mlc-ai/web-llm` package (`pre
 ## Installing Asher AI Bot on Android
 
 1. Open your deployed HTTPS URL (GitHub Pages or Cloudflare Pages) in **Chrome for Android**.
-2. Tap **Install Asher AI Bot** inside the app (or Chrome's menu → **Install app / Add to Home screen**).
+2. Tap **Install App** inside the app (or Chrome's menu → **Install app / Add to Home screen**).
 3. Launch Asher AI Bot directly from your home screen in standalone mode.
 
 ## Privacy

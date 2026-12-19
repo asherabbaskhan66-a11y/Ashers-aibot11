@@ -34,6 +34,8 @@ export default defineConfig(() => {
           orientation: 'portrait',
           start_url: './',
           scope: './',
+          categories: ['productivity', 'utilities'],
+          prefer_related_applications: false,
           icons: [
             {
               src: 'pwa-192x192.png',
@@ -58,6 +60,8 @@ export default defineConfig(() => {
         workbox: {
           maximumFileSizeToCacheInBytes: 15 * 1024 * 1024,
           globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2}'],
+          navigateFallback: 'index.html',
+          cleanupOutdatedCaches: true,
           runtimeCaching: [
             {
               urlPattern: /^https:\/\/fonts\.googleapis\.com\/.*/i,
